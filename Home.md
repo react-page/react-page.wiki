@@ -8,3 +8,7 @@ QTI:
 
 * https://www.oercommons.org/contribute/
 * http://www.concrete5.org
+
+Libre office is building a web editor:
+
+* http://www.libreoffice.org
